@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Rate & Review portal</title>
+</head>
+<body>
+    <main>
+        <h1>Rate Us</h1>
+        <form action="">
+            <h3>Name : </h3>
+            <input type="text" required placeholder="Enter your name" id="name">
+            <h3>Rating : </h3>
+            <div class="starbox">
+                <i class="fa-solid fa-star star" id="s1" ></i>
+                <i class="fa-solid fa-star star" id="s2" ></i>
+                <i class="fa-solid fa-star star" id="s3" ></i>
+                <i class="fa-solid fa-star star" id="s4" ></i>
+                <i class="fa-solid fa-star star" id="s5" ></i>
+            </div>
+            <h3>Your feedback : </h3>
+            <textarea name="user_comments" id="comments" rows="6" cols="20" placeholder="Type your feedback here"  ></textarea>
+            <div class="btn_box">
+                <button id="submit">Submit</button>
+            </div>
+        </form>
+        <div class="display">
+
+        </div>
+    </main>
+    <script src="app.js"></script>
+</body>
+</html>
